@@ -1,0 +1,47 @@
+Sistema operativo
+
+.DS_Store Thumbs.db
+
+Logs
+
+logs .log npm-debug.log yarn-debug.log yarn-error.log
+
+Dependencias
+
+node_modules/ vendor/
+
+Variables de entorno
+
+.env .env. .env
+
+Build / output
+
+dist/ build/ out/ coverage/
+
+Archivos temporales
+
+.tmp .temp .cache/ *.swp
+
+IDEs y editores
+
+.vscode/ .idea/ .sublime-project .sublime-workspace
+
+Archivos de sistema
+
+.pid .seed *.pid.lock
+
+Archivos comprimidos
+
+.zip .tar .gz .rar
+
+Archivos binarios
+
+.exe .dll .so .dylib
+
+Test outputs
+
+coverage/ .nyc_output/
+
+Mac / Linux ocultos
+
+.*.swp
